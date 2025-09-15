@@ -11,8 +11,6 @@ You can click the Preview link to take a look at your changes.
 
 ### Contact me
 
-<img width="250" height="250" alt="pfp" align="right" src="https://github.com/user-attachments/assets/9e6822dc-930f-4526-8d03-a615632dc6b3" />
-
 [<img alt="GitHub followers" src="https://img.shields.io/github/followers/Marcos-Godinho-Filho?label=Follow&style=social" height="22" title="Follow me"/>][github]
 [<img alt="Mail to Marcos" src="https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white" height="22" title="omarcosgodinhofilho@gmail.com" />][email]
 [<img alt="Linkedin Profile" src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&link=https://www.linkedin.com/in/marcos-godinho-filho-78b533256/" height="22" title="marcos-godinho-filho" />][linkedin] 
